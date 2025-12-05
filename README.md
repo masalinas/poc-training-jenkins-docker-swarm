@@ -174,5 +174,8 @@ After deploy configure the admin password as usual an login in the new portainer
 https://192.168.49.2:9443
 ```
 
+Portainer in Swarm mode
 ![Portainer Swarm Mode](./images/portainer_swarm_mode.png "Portainer Swarm Mode")
 
+Swarm Cluster Visualizer
+![Portainer Swarm Cluster](./images/portainer_swarm_cluster.png "Portainer Swarm Cluster")
