@@ -146,3 +146,33 @@ volumes:
   worker1-data:
   worker2-data:
 ```
+
+## Desploy Portianer
+Follow the next steps to deploy portainer inside the cluster swarm DinD to have extra functionalities inside
+
+- **STEP1**: Create a volume
+Login into the manager node of the cluster and create the volume for portainer
+```
+$ docker volume create portainer_data
+```
+
+- **STEP1**: Deploy portainer
+```
+$ docker run -d \
+  -p 9000:9000 \
+  -p 9443:9443 \
+  --name portainer \
+  --restart=always \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  -v portainer_data:/data \
+  portainer/portainer-ce:latest
+```
+
+After deploy configure the admin password as usual an login in the new portainer portal. In this case we will use the manager node ip for it
+
+```
+https://192.168.49.2:9443
+```
+
+![Portainer Swarm Mode](./images/portainer_swarm_mode.png "Portainer Swarm Mode")
+
