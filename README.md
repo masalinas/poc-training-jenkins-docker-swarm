@@ -1,5 +1,5 @@
 # Description
-A simple Docker Swarm cluster made of: one manager and two workers using docker containers
+A simple Docker Swarm cluster made of: one manager and two workers using docker containers using DinD
 
 ## Desploy
 Follow the next steps to deploy your docker swarm cluster. We will you the docker in docker images `docker:dind`
